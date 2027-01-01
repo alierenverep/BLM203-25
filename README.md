@@ -37,8 +37,6 @@ Kayıtlar doğrulandı. Tam tur: 100000
 
 uret fonksiyonu 20325 + n tohumunu kullanır. Rastgele permütasyon, n // 20 ayrık komşu takası, ters sıra ve 0–7 arası tekrarlı anahtarlar için n = 100, 500, 1000 denenir. Isınmadan sonra yöntem sırası dönüşümlüdür. ham.csv içinde 168 süre nanosaniye, ozet.csv içinde medyan ve uçlar milisaniye cinsindendir. Sonuçlar bilgisayara göre değişir. test_sirala.py içindeki 13 testten sonuncusu 729 farklı diziyi de tarar. Hazır sıralama sadece testte referans olarak kullanılır.
 
-Kod, testler ve dokümantasyon OpenAI ChatGPT desteğiyle hazırlanmıştır.
-
 ## Masaüstü uygulaması
 
 Windows üzerinde Tkinter içeren Python 3.12 kuruluysa Uygulama.pyw dosyasına çift tıklayın. Alternatif olarak terminalde python Uygulama.pyw komutunu çalıştırın. Ek paket gerekmez. Ölçümleri ve yuva başına yazma bütçesini girip Karşılaştır düğmesine basın. Hazır veri düğmeleri 100 kayıt oluşturur ve sonuçları otomatik gösterir. Masaüstünde tek çalışma süresi gösterilir. Yedi tekrarlı deney için komut satırında python sirala.py --deney komutunu kullanın.
